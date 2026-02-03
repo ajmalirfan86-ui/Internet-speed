@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeedTest | Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <main class="container">
+        <div class="glass-panel">
+            <header>
+                <h1>SPEED<span>TESTER</span></h1>
+                <div class="status-indicator" id="status-text">Ready</div>
+            </header>
+
+            <div class="gauge-container">
+                <svg class="gauge" viewBox="0 0 200 100">
+                    <!-- Background Arc -->
+                    <path class="gauge-bg" d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="20" stroke-linecap="round"/>
+                    <!-- Progress Arc -->
+                    <path id="gauge-progress" class="gauge-progress" d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="#00d2ff" stroke-width="20" stroke-linecap="round" stroke-dasharray="251.2" stroke-dashoffset="251.2"/>
+                </svg>
+                <div class="speed-value">
+                    <span id="speed-display">0.0</span>
+                    <span class="unit">Mbps</span>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="label">PING</span>
+                    <span class="value" id="ping-value">--</span>
+                    <span class="unit-small">ms</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">DOWNLOAD</span>
+                    <span class="value" id="download-value">--</span>
+                    <span class="unit-small">Mbps</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">UPLOAD</span>
+                    <span class="value" id="upload-value">--</span>
+                    <span class="unit-small">Mbps</span>
+                </div>
+            </div>
+
+            <button id="start-btn" class="glow-button">START TEST</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
